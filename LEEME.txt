@@ -3,3 +3,4 @@ EPK Carmen Gama - web completa
 Para verla: abre index.html con tu navegador (Chrome, Safari, Firefox...). Deja todos los archivos dentro de esta carpeta.
 Para publicarla en internet: sube la carpeta completa (index.html y assets) a cualquier alojamiento web estatico, por ejemplo Netlify, GitHub Pages o el hosting de tu dominio.
 Todo va incluido (fotos, audios, videos y tipografias), asi que tambien funciona sin conexion.
+Versión actualizada: diciembre 2026
